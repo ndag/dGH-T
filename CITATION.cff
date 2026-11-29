@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "Arboreal GH"
+type: software
+version: "0.1.0"
+authors:
+  - family-names: "Mémoli"
+    given-names: "Facundo"
+  - family-names: "Rodríguez-Martín"
+    given-names: "Saúl"
+  - family-names: "Wan"
+    given-names: "Zhengchao"
+repository-code: "https://github.com/ndag/dGH-T"
+url: "https://ndag.github.io/dGH-T/"

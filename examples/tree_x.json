@@ -1,0 +1,8 @@
+{
+  "vertices": ["center", "a", "b", "c"],
+  "edges": [
+    ["center", "a", "3/2"],
+    ["center", "b", "4"],
+    ["center", "c", "7/3"]
+  ]
+}

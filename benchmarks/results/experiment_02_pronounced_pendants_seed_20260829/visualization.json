@@ -1,0 +1,1532 @@
+{
+  "points": [
+    {
+      "id": "F01-V01",
+      "family": 1,
+      "variant": 1,
+      "pendants": 3,
+      "x": -0.6358738812740716,
+      "y": 0.6235101076724803,
+      "cluster": 1
+    },
+    {
+      "id": "F01-V02",
+      "family": 1,
+      "variant": 2,
+      "pendants": 4,
+      "x": -0.6256642109881247,
+      "y": 0.6072179018485478,
+      "cluster": 1
+    },
+    {
+      "id": "F01-V03",
+      "family": 1,
+      "variant": 3,
+      "pendants": 5,
+      "x": -0.6319150739876593,
+      "y": 0.6171930737778654,
+      "cluster": 1
+    },
+    {
+      "id": "F01-V04",
+      "family": 1,
+      "variant": 4,
+      "pendants": 6,
+      "x": -0.6339157178118172,
+      "y": 0.6203852635840688,
+      "cluster": 1
+    },
+    {
+      "id": "F01-V05",
+      "family": 1,
+      "variant": 5,
+      "pendants": 3,
+      "x": -0.6346151237951466,
+      "y": 0.621501198202628,
+      "cluster": 1
+    },
+    {
+      "id": "F01-V06",
+      "family": 1,
+      "variant": 6,
+      "pendants": 4,
+      "x": -0.6358738812740725,
+      "y": 0.623510107672479,
+      "cluster": 1
+    },
+    {
+      "id": "F01-V07",
+      "family": 1,
+      "variant": 7,
+      "pendants": 5,
+      "x": -0.6319150739876586,
+      "y": 0.6171930737778655,
+      "cluster": 1
+    },
+    {
+      "id": "F01-V08",
+      "family": 1,
+      "variant": 8,
+      "pendants": 6,
+      "x": -0.634615123795147,
+      "y": 0.6215011982026251,
+      "cluster": 1
+    },
+    {
+      "id": "F01-V09",
+      "family": 1,
+      "variant": 9,
+      "pendants": 3,
+      "x": -0.6349382326002249,
+      "y": 0.6220169236556284,
+      "cluster": 1
+    },
+    {
+      "id": "F01-V10",
+      "family": 1,
+      "variant": 10,
+      "pendants": 4,
+      "x": -0.6330186995829667,
+      "y": 0.6189539767201012,
+      "cluster": 1
+    },
+    {
+      "id": "F02-V01",
+      "family": 2,
+      "variant": 1,
+      "pendants": 3,
+      "x": 3.673668983305246,
+      "y": 0.6382332328580889,
+      "cluster": 2
+    },
+    {
+      "id": "F02-V02",
+      "family": 2,
+      "variant": 2,
+      "pendants": 4,
+      "x": 3.6466278801392202,
+      "y": 0.6305830757029182,
+      "cluster": 2
+    },
+    {
+      "id": "F02-V03",
+      "family": 2,
+      "variant": 3,
+      "pendants": 5,
+      "x": 3.646627880139221,
+      "y": 0.6305830757029183,
+      "cluster": 2
+    },
+    {
+      "id": "F02-V04",
+      "family": 2,
+      "variant": 4,
+      "pendants": 6,
+      "x": 3.6594496950298434,
+      "y": 0.6342108168930464,
+      "cluster": 2
+    },
+    {
+      "id": "F02-V05",
+      "family": 2,
+      "variant": 5,
+      "pendants": 3,
+      "x": 3.6770453623926658,
+      "y": 0.6391792526360167,
+      "cluster": 2
+    },
+    {
+      "id": "F02-V06",
+      "family": 2,
+      "variant": 6,
+      "pendants": 4,
+      "x": 3.6695363624194757,
+      "y": 0.637064217396266,
+      "cluster": 2
+    },
+    {
+      "id": "F02-V07",
+      "family": 2,
+      "variant": 7,
+      "pendants": 5,
+      "x": 3.671575689984761,
+      "y": 0.6376394309002091,
+      "cluster": 2
+    },
+    {
+      "id": "F02-V08",
+      "family": 2,
+      "variant": 8,
+      "pendants": 6,
+      "x": 3.6704469578613192,
+      "y": 0.6373217613169015,
+      "cluster": 2
+    },
+    {
+      "id": "F02-V09",
+      "family": 2,
+      "variant": 9,
+      "pendants": 3,
+      "x": 3.630824369425273,
+      "y": 0.6261141193908226,
+      "cluster": 2
+    },
+    {
+      "id": "F02-V10",
+      "family": 2,
+      "variant": 10,
+      "pendants": 4,
+      "x": 3.6249186665910114,
+      "y": 0.6244465835548638,
+      "cluster": 2
+    },
+    {
+      "id": "F03-V01",
+      "family": 3,
+      "variant": 1,
+      "pendants": 3,
+      "x": 0.31799869347933646,
+      "y": -2.7675655781547035,
+      "cluster": 3
+    },
+    {
+      "id": "F03-V02",
+      "family": 3,
+      "variant": 2,
+      "pendants": 4,
+      "x": 0.3167849014401793,
+      "y": -2.7502444563631325,
+      "cluster": 3
+    },
+    {
+      "id": "F03-V03",
+      "family": 3,
+      "variant": 3,
+      "pendants": 5,
+      "x": 0.32143892655770984,
+      "y": -2.816643753482021,
+      "cluster": 3
+    },
+    {
+      "id": "F03-V04",
+      "family": 3,
+      "variant": 4,
+      "pendants": 6,
+      "x": 0.3212874697907302,
+      "y": -2.8144848203173862,
+      "cluster": 3
+    },
+    {
+      "id": "F03-V05",
+      "family": 3,
+      "variant": 5,
+      "pendants": 3,
+      "x": 0.32032579931221283,
+      "y": -2.8007696619054827,
+      "cluster": 3
+    },
+    {
+      "id": "F03-V06",
+      "family": 3,
+      "variant": 6,
+      "pendants": 4,
+      "x": 0.3165843730196309,
+      "y": -2.7473987926002486,
+      "cluster": 3
+    },
+    {
+      "id": "F03-V07",
+      "family": 3,
+      "variant": 7,
+      "pendants": 5,
+      "x": 0.3181982055036354,
+      "y": -2.7703876526416384,
+      "cluster": 3
+    },
+    {
+      "id": "F03-V08",
+      "family": 3,
+      "variant": 8,
+      "pendants": 6,
+      "x": 0.3203257993122126,
+      "y": -2.800769661905483,
+      "cluster": 3
+    },
+    {
+      "id": "F03-V09",
+      "family": 3,
+      "variant": 9,
+      "pendants": 3,
+      "x": 0.32143892655770984,
+      "y": -2.816643753482021,
+      "cluster": 3
+    },
+    {
+      "id": "F03-V10",
+      "family": 3,
+      "variant": 10,
+      "pendants": 4,
+      "x": 0.32122651739081504,
+      "y": -2.8136159256473574,
+      "cluster": 3
+    },
+    {
+      "id": "F04-V01",
+      "family": 4,
+      "variant": 1,
+      "pendants": 3,
+      "x": -0.3219774366445317,
+      "y": -0.23339965530982393,
+      "cluster": 4
+    },
+    {
+      "id": "F04-V02",
+      "family": 4,
+      "variant": 2,
+      "pendants": 4,
+      "x": -0.3203455129417856,
+      "y": -0.23146921525818884,
+      "cluster": 4
+    },
+    {
+      "id": "F04-V03",
+      "family": 4,
+      "variant": 3,
+      "pendants": 5,
+      "x": -0.32325358622377126,
+      "y": -0.23490913326366702,
+      "cluster": 4
+    },
+    {
+      "id": "F04-V04",
+      "family": 4,
+      "variant": 4,
+      "pendants": 6,
+      "x": -0.3227824460643601,
+      "y": -0.23435190787548857,
+      "cluster": 4
+    },
+    {
+      "id": "F04-V05",
+      "family": 4,
+      "variant": 5,
+      "pendants": 3,
+      "x": -0.3215097265086867,
+      "y": -0.23284641334454134,
+      "cluster": 4
+    },
+    {
+      "id": "F04-V06",
+      "family": 4,
+      "variant": 6,
+      "pendants": 4,
+      "x": -0.3226859160705785,
+      "y": -0.23433922738261634,
+      "cluster": 4
+    },
+    {
+      "id": "F04-V07",
+      "family": 4,
+      "variant": 7,
+      "pendants": 5,
+      "x": -0.32034551294178554,
+      "y": -0.23146921525818895,
+      "cluster": 4
+    },
+    {
+      "id": "F04-V08",
+      "family": 4,
+      "variant": 8,
+      "pendants": 6,
+      "x": -0.2904210043535516,
+      "y": -0.26370603073297955,
+      "cluster": 4
+    },
+    {
+      "id": "F04-V09",
+      "family": 4,
+      "variant": 9,
+      "pendants": 3,
+      "x": -0.32260918635042346,
+      "y": -0.2341469562321225,
+      "cluster": 4
+    },
+    {
+      "id": "F04-V10",
+      "family": 4,
+      "variant": 10,
+      "pendants": 4,
+      "x": -0.32325358622377126,
+      "y": -0.23490913326366736,
+      "cluster": 4
+    },
+    {
+      "id": "F05-V01",
+      "family": 5,
+      "variant": 1,
+      "pendants": 3,
+      "x": -0.3942286916981752,
+      "y": -0.0928167302815834,
+      "cluster": 5
+    },
+    {
+      "id": "F05-V02",
+      "family": 5,
+      "variant": 2,
+      "pendants": 4,
+      "x": -0.39789543973808844,
+      "y": -0.09596163755842028,
+      "cluster": 5
+    },
+    {
+      "id": "F05-V03",
+      "family": 5,
+      "variant": 3,
+      "pendants": 5,
+      "x": -0.39878024237630233,
+      "y": -0.09630573648990408,
+      "cluster": 5
+    },
+    {
+      "id": "F05-V04",
+      "family": 5,
+      "variant": 4,
+      "pendants": 6,
+      "x": -0.39789543973808844,
+      "y": -0.09596163755842031,
+      "cluster": 5
+    },
+    {
+      "id": "F05-V05",
+      "family": 5,
+      "variant": 5,
+      "pendants": 3,
+      "x": -0.008170500095585183,
+      "y": -0.477043238784766,
+      "cluster": 5
+    },
+    {
+      "id": "F05-V06",
+      "family": 5,
+      "variant": 6,
+      "pendants": 4,
+      "x": -0.3950757815485536,
+      "y": -0.09348950128786404,
+      "cluster": 5
+    },
+    {
+      "id": "F05-V07",
+      "family": 5,
+      "variant": 7,
+      "pendants": 5,
+      "x": -0.26361772766724245,
+      "y": -0.24419487049265823,
+      "cluster": 5
+    },
+    {
+      "id": "F05-V08",
+      "family": 5,
+      "variant": 8,
+      "pendants": 6,
+      "x": -0.39555540462500505,
+      "y": -0.09367825533986206,
+      "cluster": 5
+    },
+    {
+      "id": "F05-V09",
+      "family": 5,
+      "variant": 9,
+      "pendants": 3,
+      "x": -0.39830582249339735,
+      "y": -0.09612296375240456,
+      "cluster": 5
+    },
+    {
+      "id": "F05-V10",
+      "family": 5,
+      "variant": 10,
+      "pendants": 4,
+      "x": -0.39789543973808866,
+      "y": -0.09596163755842028,
+      "cluster": 5
+    },
+    {
+      "id": "F06-V01",
+      "family": 6,
+      "variant": 1,
+      "pendants": 3,
+      "x": -0.4815578910114231,
+      "y": 0.18185946279405152,
+      "cluster": 6
+    },
+    {
+      "id": "F06-V02",
+      "family": 6,
+      "variant": 2,
+      "pendants": 4,
+      "x": -0.48155789101142293,
+      "y": 0.18185946279405138,
+      "cluster": 6
+    },
+    {
+      "id": "F06-V03",
+      "family": 6,
+      "variant": 3,
+      "pendants": 5,
+      "x": -0.477550886450527,
+      "y": 0.17939537786993995,
+      "cluster": 6
+    },
+    {
+      "id": "F06-V04",
+      "family": 6,
+      "variant": 4,
+      "pendants": 6,
+      "x": -0.4761043065667634,
+      "y": 0.1785056698580925,
+      "cluster": 6
+    },
+    {
+      "id": "F06-V05",
+      "family": 6,
+      "variant": 5,
+      "pendants": 3,
+      "x": -0.4736946884099982,
+      "y": 0.1770241758099785,
+      "cluster": 6
+    },
+    {
+      "id": "F06-V06",
+      "family": 6,
+      "variant": 6,
+      "pendants": 4,
+      "x": -0.4818024251778463,
+      "y": 0.1820086432401865,
+      "cluster": 6
+    },
+    {
+      "id": "F06-V07",
+      "family": 6,
+      "variant": 7,
+      "pendants": 5,
+      "x": -0.48081519101911946,
+      "y": 0.18140166496294574,
+      "cluster": 6
+    },
+    {
+      "id": "F06-V08",
+      "family": 6,
+      "variant": 8,
+      "pendants": 6,
+      "x": -0.47369468840999823,
+      "y": 0.17702417580997856,
+      "cluster": 6
+    },
+    {
+      "id": "F06-V09",
+      "family": 6,
+      "variant": 9,
+      "pendants": 3,
+      "x": -0.47955738974200846,
+      "y": 0.1806295497660701,
+      "cluster": 6
+    },
+    {
+      "id": "F06-V10",
+      "family": 6,
+      "variant": 10,
+      "pendants": 4,
+      "x": -0.4817769502317769,
+      "y": 0.18199391134173645,
+      "cluster": 6
+    },
+    {
+      "id": "F07-V01",
+      "family": 7,
+      "variant": 1,
+      "pendants": 3,
+      "x": -0.4478936819324807,
+      "y": 0.13811529043996185,
+      "cluster": 7
+    },
+    {
+      "id": "F07-V02",
+      "family": 7,
+      "variant": 2,
+      "pendants": 4,
+      "x": -0.4477868781278716,
+      "y": 0.1380617200807618,
+      "cluster": 7
+    },
+    {
+      "id": "F07-V03",
+      "family": 7,
+      "variant": 3,
+      "pendants": 5,
+      "x": -0.44728388276453696,
+      "y": 0.1378097160813,
+      "cluster": 7
+    },
+    {
+      "id": "F07-V04",
+      "family": 7,
+      "variant": 4,
+      "pendants": 6,
+      "x": -0.44304406758603604,
+      "y": 0.13331467879898354,
+      "cluster": 7
+    },
+    {
+      "id": "F07-V05",
+      "family": 7,
+      "variant": 5,
+      "pendants": 3,
+      "x": -0.44329930010115476,
+      "y": 0.13575010530850146,
+      "cluster": 7
+    },
+    {
+      "id": "F07-V06",
+      "family": 7,
+      "variant": 6,
+      "pendants": 4,
+      "x": -0.4414828206953342,
+      "y": 0.13497422320357036,
+      "cluster": 7
+    },
+    {
+      "id": "F07-V07",
+      "family": 7,
+      "variant": 7,
+      "pendants": 5,
+      "x": -0.447339395080657,
+      "y": 0.13777281568357216,
+      "cluster": 7
+    },
+    {
+      "id": "F07-V08",
+      "family": 7,
+      "variant": 8,
+      "pendants": 6,
+      "x": 0.16969065316828574,
+      "y": -0.18343045364059485,
+      "cluster": 7
+    },
+    {
+      "id": "F07-V09",
+      "family": 7,
+      "variant": 9,
+      "pendants": 3,
+      "x": -0.4433508985567241,
+      "y": 0.13584096258268022,
+      "cluster": 7
+    },
+    {
+      "id": "F07-V10",
+      "family": 7,
+      "variant": 10,
+      "pendants": 4,
+      "x": -0.443350898556724,
+      "y": 0.13584096258268016,
+      "cluster": 7
+    },
+    {
+      "id": "F08-V01",
+      "family": 8,
+      "variant": 1,
+      "pendants": 3,
+      "x": -0.5531823939269422,
+      "y": 0.4096164377203596,
+      "cluster": 8
+    },
+    {
+      "id": "F08-V02",
+      "family": 8,
+      "variant": 2,
+      "pendants": 4,
+      "x": -0.5873639755269146,
+      "y": 0.4660871735598516,
+      "cluster": 8
+    },
+    {
+      "id": "F08-V03",
+      "family": 8,
+      "variant": 3,
+      "pendants": 5,
+      "x": -0.5920138271383641,
+      "y": 0.47179179938266497,
+      "cluster": 8
+    },
+    {
+      "id": "F08-V04",
+      "family": 8,
+      "variant": 4,
+      "pendants": 6,
+      "x": -0.48387726966782524,
+      "y": 0.3137149608365833,
+      "cluster": 8
+    },
+    {
+      "id": "F08-V05",
+      "family": 8,
+      "variant": 5,
+      "pendants": 3,
+      "x": -0.5523300990253496,
+      "y": 0.40857021430933627,
+      "cluster": 8
+    },
+    {
+      "id": "F08-V06",
+      "family": 8,
+      "variant": 6,
+      "pendants": 4,
+      "x": -0.5948461112926993,
+      "y": 0.4751293946801988,
+      "cluster": 8
+    },
+    {
+      "id": "F08-V07",
+      "family": 8,
+      "variant": 7,
+      "pendants": 5,
+      "x": -0.5937023532721357,
+      "y": 0.47368981488778594,
+      "cluster": 8
+    },
+    {
+      "id": "F08-V08",
+      "family": 8,
+      "variant": 8,
+      "pendants": 6,
+      "x": -0.5485571024159598,
+      "y": 0.4039564979624358,
+      "cluster": 8
+    },
+    {
+      "id": "F08-V09",
+      "family": 8,
+      "variant": 9,
+      "pendants": 3,
+      "x": -0.5531823939269422,
+      "y": 0.4096164377203595,
+      "cluster": 8
+    },
+    {
+      "id": "F08-V10",
+      "family": 8,
+      "variant": 10,
+      "pendants": 4,
+      "x": -0.5512442419158062,
+      "y": 0.40728604364526055,
+      "cluster": 8
+    },
+    {
+      "id": "F09-V01",
+      "family": 9,
+      "variant": 1,
+      "pendants": 3,
+      "x": -0.6267702779300938,
+      "y": 0.600983890699494,
+      "cluster": 9
+    },
+    {
+      "id": "F09-V02",
+      "family": 9,
+      "variant": 2,
+      "pendants": 4,
+      "x": -0.6229691206936572,
+      "y": 0.5950416666252566,
+      "cluster": 9
+    },
+    {
+      "id": "F09-V03",
+      "family": 9,
+      "variant": 3,
+      "pendants": 5,
+      "x": -0.6219923634493282,
+      "y": 0.5935146471017642,
+      "cluster": 9
+    },
+    {
+      "id": "F09-V04",
+      "family": 9,
+      "variant": 4,
+      "pendants": 6,
+      "x": -0.6271728443597004,
+      "y": 0.6016138726491753,
+      "cluster": 9
+    },
+    {
+      "id": "F09-V05",
+      "family": 9,
+      "variant": 5,
+      "pendants": 3,
+      "x": -0.6207943054497764,
+      "y": 0.5916426345193005,
+      "cluster": 9
+    },
+    {
+      "id": "F09-V06",
+      "family": 9,
+      "variant": 6,
+      "pendants": 4,
+      "x": -0.6277251043652904,
+      "y": 0.6024639381063384,
+      "cluster": 9
+    },
+    {
+      "id": "F09-V07",
+      "family": 9,
+      "variant": 7,
+      "pendants": 5,
+      "x": -0.6267702779300938,
+      "y": 0.6009838906994938,
+      "cluster": 9
+    },
+    {
+      "id": "F09-V08",
+      "family": 9,
+      "variant": 8,
+      "pendants": 6,
+      "x": -0.6221901354883868,
+      "y": 0.5938217997882083,
+      "cluster": 9
+    },
+    {
+      "id": "F09-V09",
+      "family": 9,
+      "variant": 9,
+      "pendants": 3,
+      "x": -0.6280249258835716,
+      "y": 0.6029426302788307,
+      "cluster": 9
+    },
+    {
+      "id": "F09-V10",
+      "family": 9,
+      "variant": 10,
+      "pendants": 4,
+      "x": -0.6219019293113328,
+      "y": 0.5933770454766438,
+      "cluster": 9
+    },
+    {
+      "id": "F10-V01",
+      "family": 10,
+      "variant": 1,
+      "pendants": 3,
+      "x": -0.6349210488078315,
+      "y": 0.6206086200369716,
+      "cluster": 10
+    },
+    {
+      "id": "F10-V02",
+      "family": 10,
+      "variant": 2,
+      "pendants": 4,
+      "x": -0.628323342180489,
+      "y": 0.6101085520550085,
+      "cluster": 10
+    },
+    {
+      "id": "F10-V03",
+      "family": 10,
+      "variant": 3,
+      "pendants": 5,
+      "x": -0.6352203542535199,
+      "y": 0.6210846760890003,
+      "cluster": 10
+    },
+    {
+      "id": "F10-V04",
+      "family": 10,
+      "variant": 4,
+      "pendants": 6,
+      "x": -0.6336279250173247,
+      "y": 0.6185511931346827,
+      "cluster": 10
+    },
+    {
+      "id": "F10-V05",
+      "family": 10,
+      "variant": 5,
+      "pendants": 3,
+      "x": -0.6251319715968195,
+      "y": 0.6050338005664723,
+      "cluster": 10
+    },
+    {
+      "id": "F10-V06",
+      "family": 10,
+      "variant": 6,
+      "pendants": 4,
+      "x": -0.6346080614802075,
+      "y": 0.620110725584133,
+      "cluster": 10
+    },
+    {
+      "id": "F10-V07",
+      "family": 10,
+      "variant": 7,
+      "pendants": 5,
+      "x": -0.6283233421804889,
+      "y": 0.6101085520550086,
+      "cluster": 10
+    },
+    {
+      "id": "F10-V08",
+      "family": 10,
+      "variant": 8,
+      "pendants": 6,
+      "x": -0.6315302139330236,
+      "y": 0.61521213700236,
+      "cluster": 10
+    },
+    {
+      "id": "F10-V09",
+      "family": 10,
+      "variant": 9,
+      "pendants": 3,
+      "x": -0.6352203542535199,
+      "y": 0.6210846760890003,
+      "cluster": 10
+    },
+    {
+      "id": "F10-V10",
+      "family": 10,
+      "variant": 10,
+      "pendants": 4,
+      "x": -0.6306108915756207,
+      "y": 0.6137489234285483,
+      "cluster": 10
+    }
+  ],
+  "linkage": [
+    {
+      "left": 61,
+      "right": 60,
+      "distance": 0.9666666666666667,
+      "count": 2
+    },
+    {
+      "left": 100,
+      "right": 62,
+      "distance": 0.9666666666666667,
+      "count": 3
+    },
+    {
+      "left": 66,
+      "right": 101,
+      "distance": 0.9666666666666667,
+      "count": 4
+    },
+    {
+      "left": 0,
+      "right": 5,
+      "distance": 1.0333333333333334,
+      "count": 2
+    },
+    {
+      "left": 88,
+      "right": 83,
+      "distance": 1.0333333333333334,
+      "count": 2
+    },
+    {
+      "left": 39,
+      "right": 32,
+      "distance": 1.0333333333333334,
+      "count": 2
+    },
+    {
+      "left": 98,
+      "right": 92,
+      "distance": 1.0666666666666667,
+      "count": 2
+    },
+    {
+      "left": 59,
+      "right": 50,
+      "distance": 1.0666666666666667,
+      "count": 2
+    },
+    {
+      "left": 51,
+      "right": 107,
+      "distance": 1.0666666666666667,
+      "count": 3
+    },
+    {
+      "left": 22,
+      "right": 28,
+      "distance": 1.0666666666666667,
+      "count": 2
+    },
+    {
+      "left": 14,
+      "right": 10,
+      "distance": 1.1,
+      "count": 2
+    },
+    {
+      "left": 90,
+      "right": 106,
+      "distance": 1.1333333333333333,
+      "count": 3
+    },
+    {
+      "left": 108,
+      "right": 55,
+      "distance": 1.1333333333333333,
+      "count": 4
+    },
+    {
+      "left": 112,
+      "right": 58,
+      "distance": 1.1333333333333333,
+      "count": 5
+    },
+    {
+      "left": 48,
+      "right": 42,
+      "distance": 1.1333333333333333,
+      "count": 2
+    },
+    {
+      "left": 109,
+      "right": 23,
+      "distance": 1.1333333333333333,
+      "count": 3
+    },
+    {
+      "left": 29,
+      "right": 115,
+      "distance": 1.1462783171521036,
+      "count": 4
+    },
+    {
+      "left": 111,
+      "right": 95,
+      "distance": 1.1666666666666667,
+      "count": 4
+    },
+    {
+      "left": 56,
+      "right": 113,
+      "distance": 1.1666666666666667,
+      "count": 6
+    },
+    {
+      "left": 78,
+      "right": 70,
+      "distance": 1.2,
+      "count": 2
+    },
+    {
+      "left": 17,
+      "right": 110,
+      "distance": 1.2176125899882806,
+      "count": 3
+    },
+    {
+      "left": 93,
+      "right": 117,
+      "distance": 1.2333333333333334,
+      "count": 5
+    },
+    {
+      "left": 80,
+      "right": 86,
+      "distance": 1.2333333333333334,
+      "count": 2
+    },
+    {
+      "left": 122,
+      "right": 104,
+      "distance": 1.2333333333333334,
+      "count": 4
+    },
+    {
+      "left": 33,
+      "right": 105,
+      "distance": 1.2333333333333334,
+      "count": 3
+    },
+    {
+      "left": 120,
+      "right": 15,
+      "distance": 1.2333333333333334,
+      "count": 4
+    },
+    {
+      "left": 16,
+      "right": 125,
+      "distance": 1.2333333333333334,
+      "count": 5
+    },
+    {
+      "left": 103,
+      "right": 8,
+      "distance": 1.2350877192982457,
+      "count": 3
+    },
+    {
+      "left": 4,
+      "right": 127,
+      "distance": 1.2666666666666666,
+      "count": 4
+    },
+    {
+      "left": 128,
+      "right": 7,
+      "distance": 1.2666666666666666,
+      "count": 5
+    },
+    {
+      "left": 85,
+      "right": 123,
+      "distance": 1.2666666666666666,
+      "count": 5
+    },
+    {
+      "left": 89,
+      "right": 130,
+      "distance": 1.2666666666666666,
+      "count": 6
+    },
+    {
+      "left": 72,
+      "right": 75,
+      "distance": 1.2666666666666666,
+      "count": 2
+    },
+    {
+      "left": 132,
+      "right": 119,
+      "distance": 1.2666666666666666,
+      "count": 4
+    },
+    {
+      "left": 133,
+      "right": 76,
+      "distance": 1.2666666666666666,
+      "count": 5
+    },
+    {
+      "left": 134,
+      "right": 79,
+      "distance": 1.2666666666666666,
+      "count": 6
+    },
+    {
+      "left": 102,
+      "right": 63,
+      "distance": 1.2666666666666666,
+      "count": 5
+    },
+    {
+      "left": 41,
+      "right": 114,
+      "distance": 1.2666666666666666,
+      "count": 3
+    },
+    {
+      "left": 137,
+      "right": 43,
+      "distance": 1.2666666666666666,
+      "count": 4
+    },
+    {
+      "left": 44,
+      "right": 138,
+      "distance": 1.2666666666666666,
+      "count": 5
+    },
+    {
+      "left": 139,
+      "right": 49,
+      "distance": 1.2666666666666666,
+      "count": 6
+    },
+    {
+      "left": 124,
+      "right": 38,
+      "distance": 1.2666666666666666,
+      "count": 4
+    },
+    {
+      "left": 116,
+      "right": 24,
+      "distance": 1.2666666666666666,
+      "count": 5
+    },
+    {
+      "left": 27,
+      "right": 142,
+      "distance": 1.2666666666666666,
+      "count": 6
+    },
+    {
+      "left": 13,
+      "right": 126,
+      "distance": 1.2666666666666666,
+      "count": 6
+    },
+    {
+      "left": 73,
+      "right": 135,
+      "distance": 1.28,
+      "count": 7
+    },
+    {
+      "left": 3,
+      "right": 129,
+      "distance": 1.3,
+      "count": 6
+    },
+    {
+      "left": 74,
+      "right": 145,
+      "distance": 1.3,
+      "count": 8
+    },
+    {
+      "left": 35,
+      "right": 141,
+      "distance": 1.3,
+      "count": 5
+    },
+    {
+      "left": 146,
+      "right": 9,
+      "distance": 1.3333333333333333,
+      "count": 7
+    },
+    {
+      "left": 121,
+      "right": 97,
+      "distance": 1.3333333333333333,
+      "count": 6
+    },
+    {
+      "left": 47,
+      "right": 140,
+      "distance": 1.3333333333333333,
+      "count": 7
+    },
+    {
+      "left": 148,
+      "right": 30,
+      "distance": 1.3333333333333333,
+      "count": 6
+    },
+    {
+      "left": 37,
+      "right": 152,
+      "distance": 1.3354531001589824,
+      "count": 7
+    },
+    {
+      "left": 2,
+      "right": 149,
+      "distance": 1.3666666666666667,
+      "count": 8
+    },
+    {
+      "left": 154,
+      "right": 6,
+      "distance": 1.3666666666666667,
+      "count": 9
+    },
+    {
+      "left": 99,
+      "right": 150,
+      "distance": 1.3666666666666667,
+      "count": 7
+    },
+    {
+      "left": 147,
+      "right": 71,
+      "distance": 1.3666666666666667,
+      "count": 9
+    },
+    {
+      "left": 118,
+      "right": 52,
+      "distance": 1.3666666666666667,
+      "count": 7
+    },
+    {
+      "left": 53,
+      "right": 158,
+      "distance": 1.3666666666666667,
+      "count": 8
+    },
+    {
+      "left": 153,
+      "right": 34,
+      "distance": 1.3666666666666667,
+      "count": 8
+    },
+    {
+      "left": 64,
+      "right": 136,
+      "distance": 1.4,
+      "count": 6
+    },
+    {
+      "left": 161,
+      "right": 67,
+      "distance": 1.4,
+      "count": 7
+    },
+    {
+      "left": 68,
+      "right": 162,
+      "distance": 1.4,
+      "count": 8
+    },
+    {
+      "left": 69,
+      "right": 163,
+      "distance": 1.4,
+      "count": 9
+    },
+    {
+      "left": 144,
+      "right": 11,
+      "distance": 1.4,
+      "count": 7
+    },
+    {
+      "left": 12,
+      "right": 165,
+      "distance": 1.4,
+      "count": 8
+    },
+    {
+      "left": 166,
+      "right": 19,
+      "distance": 1.4,
+      "count": 9
+    },
+    {
+      "left": 156,
+      "right": 91,
+      "distance": 1.4333333333333333,
+      "count": 8
+    },
+    {
+      "left": 96,
+      "right": 168,
+      "distance": 1.4333333333333333,
+      "count": 9
+    },
+    {
+      "left": 131,
+      "right": 81,
+      "distance": 1.4333333333333333,
+      "count": 7
+    },
+    {
+      "left": 77,
+      "right": 157,
+      "distance": 1.4333333333333333,
+      "count": 10
+    },
+    {
+      "left": 160,
+      "right": 31,
+      "distance": 1.4333333333333333,
+      "count": 9
+    },
+    {
+      "left": 172,
+      "right": 36,
+      "distance": 1.4333333333333333,
+      "count": 10
+    },
+    {
+      "left": 143,
+      "right": 20,
+      "distance": 1.4333333333333333,
+      "count": 7
+    },
+    {
+      "left": 26,
+      "right": 174,
+      "distance": 1.4333333333333333,
+      "count": 8
+    },
+    {
+      "left": 21,
+      "right": 175,
+      "distance": 1.4333333333333333,
+      "count": 9
+    },
+    {
+      "left": 170,
+      "right": 82,
+      "distance": 1.4666666666666666,
+      "count": 8
+    },
+    {
+      "left": 177,
+      "right": 87,
+      "distance": 1.4666666666666666,
+      "count": 9
+    },
+    {
+      "left": 178,
+      "right": 84,
+      "distance": 1.4666666666666666,
+      "count": 10
+    },
+    {
+      "left": 164,
+      "right": 65,
+      "distance": 1.4666666666666666,
+      "count": 10
+    },
+    {
+      "left": 151,
+      "right": 45,
+      "distance": 1.4666666666666666,
+      "count": 8
+    },
+    {
+      "left": 46,
+      "right": 181,
+      "distance": 1.4666666666666666,
+      "count": 9
+    },
+    {
+      "left": 18,
+      "right": 167,
+      "distance": 1.4666666666666666,
+      "count": 10
+    },
+    {
+      "left": 1,
+      "right": 155,
+      "distance": 1.5,
+      "count": 10
+    },
+    {
+      "left": 169,
+      "right": 94,
+      "distance": 1.5,
+      "count": 10
+    },
+    {
+      "left": 159,
+      "right": 54,
+      "distance": 1.5,
+      "count": 9
+    },
+    {
+      "left": 57,
+      "right": 186,
+      "distance": 1.5,
+      "count": 10
+    },
+    {
+      "left": 182,
+      "right": 40,
+      "distance": 1.5,
+      "count": 10
+    },
+    {
+      "left": 176,
+      "right": 25,
+      "distance": 1.5,
+      "count": 10
+    },
+    {
+      "left": 184,
+      "right": 185,
+      "distance": 3.6590436590436592,
+      "count": 20
+    },
+    {
+      "left": 190,
+      "right": 179,
+      "distance": 3.6721311475409837,
+      "count": 30
+    },
+    {
+      "left": 171,
+      "right": 191,
+      "distance": 3.7333333333333334,
+      "count": 40
+    },
+    {
+      "left": 192,
+      "right": 180,
+      "distance": 3.8823529411764706,
+      "count": 50
+    },
+    {
+      "left": 187,
+      "right": 193,
+      "distance": 3.8980891719745223,
+      "count": 60
+    },
+    {
+      "left": 194,
+      "right": 188,
+      "distance": 3.931318681318681,
+      "count": 70
+    },
+    {
+      "left": 173,
+      "right": 195,
+      "distance": 4.006359300476947,
+      "count": 80
+    },
+    {
+      "left": 196,
+      "right": 189,
+      "distance": 4.310679611650485,
+      "count": 90
+    },
+    {
+      "left": 183,
+      "right": 197,
+      "distance": 5.014565544952285,
+      "count": 100
+    }
+  ],
+  "metrics": {
+    "tree_count": 100,
+    "pair_count": 4950,
+    "family_count": 10,
+    "variants_per_family": 10,
+    "core_min_distance_exact": "1760/481",
+    "core_min_distance": 3.6590436590436592,
+    "max_distance_to_own_core_exact": "3/2",
+    "max_distance_to_own_core": 1.5,
+    "triangle_inequality_margin_exact": "317/481",
+    "triangle_inequality_margin": 0.659043659043659,
+    "adjusted_rand_index": 1.0,
+    "cluster_purity": 1.0,
+    "one_nearest_neighbor_accuracy": 1.0,
+    "tie_aware_one_nearest_neighbor_accuracy": 1.0,
+    "mean_silhouette": 0.6522354944759637,
+    "within_family_mean": 1.3777945428811451,
+    "within_family_max": 1.5,
+    "between_family_mean": 4.2121615190283,
+    "between_family_min": 3.6590436590436592,
+    "between_to_within_mean_ratio": 3.0571768053458324,
+    "strict_pairwise_gap": 2.1590436590436592,
+    "predicted_cluster_count": 10,
+    "top_2_positive_share": 0.30915414946752107,
+    "negative_eigenvalue_mass_share": 0.0013791346055070138,
+    "positive_eigenvalue_count": 98,
+    "negative_eigenvalue_count": 1,
+    "candidate_matrix_seconds": 11.169735833,
+    "variant_matrix_seconds": 1195.702598,
+    "total_seconds": 1227.640056875,
+    "workers": 4
+  }
+}
