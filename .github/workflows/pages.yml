@@ -7,6 +7,7 @@ on:
       - '.github/workflows/pages.yml'
       - 'benchmarks/build_report_data.py'
       - 'benchmarks/results/**'
+      - 'docs/assets/tree-exemplars.png'
   workflow_dispatch:
 
 permissions:

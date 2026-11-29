@@ -4,6 +4,7 @@ Exact rooted and unrooted arboreal Gromov--Hausdorff distances for finite,
 rationally weighted metric trees.
 
 **[Open the hosted demo](https://ndag.github.io/dGH-T/)** ·
+[See the exemplar trees](#exemplar-trees) ·
 [Browse the saved experiments](benchmarks/results/EXPERIMENTS.md) ·
 [Read the implementation notes](docs/implementation.md)
 
@@ -122,6 +123,18 @@ to exact diameter 12, selects 10 separated cores by maximin sampling, and
 creates 10 variants of each selected core. Every run therefore contains 100
 trees and all 4,950 exact rational pairwise distances.
 
+### Exemplar trees
+
+One tree from every family, F01–F10. Each drawing shows variant V04 from the
+pronounced-pendant experiment. Dark edges trace the generating core and
+orange edges show the six added pendants. The diagrams are schematic.
+
+[![Exemplar trees F01-V04 through F10-V04, with the six pendant edges highlighted for each family](docs/assets/tree-exemplars.png)](docs/assets/tree-exemplars.png)
+
+[Explore all ten variants in each family](https://ndag.github.io/dGH-T/experiments/pronounced-pendants/).
+
+### Results at a glance
+
 The second experiment makes the perturbations visibly harder by increasing
 both the number and length of the added pendants.
 
@@ -238,6 +251,9 @@ does not recompute tree distances. Build it into `_site` and serve it locally:
 python3 benchmarks/build_report_data.py --build-site _site
 python3 -m http.server --directory _site
 ```
+
+Regenerate the exemplar gallery with `python3 -m benchmarks.plot_tree_exemplars`
+after installing the benchmark dependencies.
 
 Then open <http://localhost:8000/>.
 

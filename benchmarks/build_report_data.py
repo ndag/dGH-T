@@ -396,8 +396,8 @@ def landing_html(experiment_details: List[Dict[str, object]]) -> str:
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Interactive companion for exact dGH–T pendant-clustering experiments.">
-  <title>dGH–T · Interactive experiment companion</title>
+  <meta name="description" content="Explore the arboreal Gromov–Hausdorff distance with exact finite-tree experiments.">
+  <title>The Arboreal Gromov–Hausdorff Distance · Interactive demo</title>
   <style>
     :root {{ color-scheme: light dark; --ink:#132119; --muted:#5d6a62; --paper:#f7f7f2; --panel:#fffef9; --line:#cfd5cd; --accent:#145f43; --accent-2:#d8eee3; }}
     * {{ box-sizing: border-box; }}
@@ -408,8 +408,7 @@ def landing_html(experiment_details: List[Dict[str, object]]) -> str:
     .brand {{ font-weight:780; letter-spacing:-.025em; text-decoration:none; }}
     header span {{ color:var(--muted); font-size:12px; }}
     .hero {{ display:grid; grid-template-columns:minmax(0,1.25fr) minmax(260px,.75fr); gap:64px; padding:86px 0 70px; }}
-    .eyebrow {{ margin:0 0 14px; color:var(--accent); font-size:12px; font-weight:750; letter-spacing:.12em; text-transform:uppercase; }}
-    h1 {{ max-width:800px; margin:0; font-size:clamp(42px,7vw,82px); font-weight:650; letter-spacing:-.055em; line-height:.97; }}
+    h1 {{ max-width:800px; margin:0; font-size:clamp(34px,6vw,70px); font-weight:650; letter-spacing:-.05em; line-height:1.02; overflow-wrap:anywhere; }}
     .lede {{ max-width:690px; margin:25px 0 0; color:var(--muted); font-size:18px; }}
     .fact-panel {{ align-self:end; padding:24px; border:1px solid var(--line); border-radius:18px; background:var(--panel); box-shadow:0 16px 50px rgba(20,45,31,.07); }}
     .fact-panel strong {{ display:block; font-size:32px; letter-spacing:-.035em; }}
@@ -418,6 +417,10 @@ def landing_html(experiment_details: List[Dict[str, object]]) -> str:
     .section-head {{ display:flex; justify-content:space-between; align-items:end; gap:24px; margin-bottom:18px; }}
     .section-head h2 {{ margin:0; font-size:27px; letter-spacing:-.025em; }}
     .section-head p {{ max-width:540px; margin:0; color:var(--muted); font-size:13px; }}
+    .exemplars {{ margin-bottom:44px; }}
+    .exemplars figure {{ margin:0; }}
+    .exemplars img {{ display:block; width:100%; height:auto; border:1px solid var(--line); border-radius:12px; }}
+    .exemplars figcaption {{ margin-top:8px; color:var(--muted); font-size:13px; }}
     .experiments {{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }}
     .experiment-card {{ display:flex; flex-direction:column; min-height:460px; padding:28px; border:1px solid var(--line); border-radius:20px; background:var(--panel); }}
     .card-topline {{ display:flex; justify-content:space-between; gap:14px; color:var(--accent); font-size:11px; font-weight:720; letter-spacing:.08em; text-transform:uppercase; }}
@@ -444,8 +447,7 @@ def landing_html(experiment_details: List[Dict[str, object]]) -> str:
     <main>
       <section class="hero">
         <div>
-          <p class="eyebrow">Interactive evidence</p>
-          <h1>Stability under pendant perturbations</h1>
+          <h1>The Arboreal Gromov–Hausdorff Distance</h1>
           <p class="lede">Two reproducible finite experiments explore whether exact dGH–T distances preserve ten generating tree families as added pendants become longer and more numerous.</p>
         </div>
         <aside class="fact-panel" aria-label="Benchmark at a glance">
@@ -453,6 +455,18 @@ def landing_html(experiment_details: List[Dict[str, object]]) -> str:
           <strong>9,900</strong><p>within-run pairwise distances across both experiments</p>
           <strong>10</strong><p>fixed generating cores shared by both runs</p>
         </aside>
+      </section>
+      <section class="exemplars" aria-labelledby="exemplars-heading">
+        <div class="section-head">
+          <h2 id="exemplars-heading">Exemplar trees</h2>
+          <p>One pronounced-pendant variant from each family, F01–F10.</p>
+        </div>
+        <figure>
+          <a href="assets/tree-exemplars.png" aria-label="View the full-size exemplar gallery">
+            <img src="assets/tree-exemplars.png" width="2620" height="1088" alt="Exemplar trees F01-V04 through F10-V04, each with six added pendant edges highlighted" decoding="async">
+          </a>
+          <figcaption>Dark edges trace the generating core. Orange edges are added pendants. Layouts are schematic.</figcaption>
+        </figure>
       </section>
       <section aria-labelledby="experiments-heading">
         <div class="section-head">
@@ -483,6 +497,12 @@ def build_site(output_directory: Path, archive_template: Path) -> None:
         template_name = archive_template.name
     output_directory.mkdir(parents=True, exist_ok=True)
     (output_directory / ".nojekyll").write_text("", encoding="utf-8")
+    asset_directory = output_directory / "assets"
+    asset_directory.mkdir(exist_ok=True)
+    shutil.copyfile(
+        REPOSITORY_ROOT / "docs" / "assets" / "tree-exemplars.png",
+        asset_directory / "tree-exemplars.png",
+    )
     template = archive_template.read_text(encoding="utf-8")
     details_rows: List[Dict[str, object]] = []
     manifest_experiments = []
